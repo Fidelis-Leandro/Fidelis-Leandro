@@ -45,6 +45,28 @@ Sou estudante de **Informática Biomédica na UFCSPA** e pesquisador no laborat�
       <p><a href="https://fidelis-leandro.github.io/hand-filter-lab/"><b>Abrir demo →</b></a> · <a href="https://github.com/Fidelis-Leandro/hand-filter-lab">Repositório</a></p>
     </td>
   </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://fidelis-leandro.github.io/MeuSemestre/">
+        <img src="https://raw.githubusercontent.com/Fidelis-Leandro/MeuSemestre/main/img/divulgacao-v2.png" alt="MeuSemestre no celular: lista de cadeiras, notas com simulador e agenda">
+      </a>
+      <sub><i>Fig. 04 — App no celular: faltas, notas e agenda por cadeira.</i></sub>
+      <h3>MeuSemestre</h3>
+      <p>App para alunos controlarem faltas, notas e provas de cada cadeira. Calcula a nota mínima para passar, tem simulador de notas e monta o semestre a partir dos PDFs dos planos de ensino. Funciona offline e sem login, com os dados só no aparelho.</p>
+      <p><code>JavaScript</code> <code>PWA</code> <code>HTML/CSS</code> <code>Service Worker</code></p>
+      <p><a href="https://fidelis-leandro.github.io/MeuSemestre/"><b>Abrir app →</b></a> · <a href="https://github.com/Fidelis-Leandro/MeuSemestre">Repositório</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://fidelis-leandro.github.io/rppg-web/">
+        <img src="assets/rppg-preview.svg" alt="Pulso pela câmera: sinal de cor da pele e frequência cardíaca por rPPG">
+      </a>
+      <sub><i>Fig. 05 — Medição de batimentos pela câmera do celular (ilustração).</i></sub>
+      <h3>Pulso pela câmera</h3>
+      <p>Estima a frequência cardíaca em tempo real só com a câmera do celular, no navegador. Localiza o rosto com MediaPipe, extrai o sinal de cor da pele (POS/CHROM), filtra e calcula o BPM pela FFT. Tudo roda no aparelho. Projeto educacional, não é dispositivo médico.</p>
+      <p><code>JavaScript</code> <code>MediaPipe</code> <code>Processamento de sinais</code> <code>FFT</code></p>
+      <p><a href="https://fidelis-leandro.github.io/rppg-web/"><b>Abrir demo →</b></a> · <a href="https://github.com/Fidelis-Leandro/rppg-web">Repositório</a></p>
+    </td>
+  </tr>
 </table>
 
 ## Tecnologias
