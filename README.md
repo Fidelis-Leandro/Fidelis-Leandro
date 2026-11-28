@@ -58,9 +58,9 @@ Sou estudante de **Informática Biomédica na UFCSPA** e pesquisador no laborat�
     </td>
     <td width="50%" valign="top">
       <a href="https://fidelis-leandro.github.io/rppg-web/">
-        <img src="assets/rppg-preview.svg" alt="Pulso pela câmera: sinal de cor da pele e frequência cardíaca por rPPG">
+        <img src="assets/rppg-capa.jpg" alt="Pulso pela câmera: celular medindo a frequência cardíaca pela câmera">
       </a>
-      <sub><i>Fig. 05 — Medição de batimentos pela câmera do celular (ilustração).</i></sub>
+      <sub><i>Fig. 05 — Medição de batimentos pela câmera do celular (imagem ilustrativa).</i></sub>
       <h3>Pulso pela câmera</h3>
       <p>Estima a frequência cardíaca em tempo real só com a câmera do celular, no navegador. Localiza o rosto com MediaPipe, extrai o sinal de cor da pele (POS/CHROM), filtra e calcula o BPM pela FFT. Tudo roda no aparelho. Projeto educacional, não é dispositivo médico.</p>
       <p><code>JavaScript</code> <code>MediaPipe</code> <code>Processamento de sinais</code> <code>FFT</code></p>
